@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="WorldExplorer.Pages.CountryDetailPage"
+             Title="Country Details">
+
+    <ScrollView Padding="16">
+        <VerticalStackLayout Spacing="12">
+
+            <!-- Флаг выбранной страны -->
+            <Image x:Name="FlagImage"
+                   HeightRequest="160"
+                   Aspect="AspectFit" />
+
+            <!-- Название страны -->
+            <Label x:Name="NameLabel"
+                   FontSize="26"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Button x:Name="FavoriteButton"
+                    Text="Toggle Favorite"
+                    Clicked="OnFavoriteClicked" />
+
+            <!-- Основные характеристики страны -->
+            <Border Padding="14" StrokeShape="RoundRectangle 12">
+                <VerticalStackLayout Spacing="8">
+                    <Label x:Name="RegionLabel" FontSize="15" />
+                    <Label x:Name="CapitalLabel" FontSize="15" />
+                    <Label x:Name="PopulationLabel" FontSize="15" />
+                    <Label x:Name="AreaLabel" FontSize="15" />
+                    <Label x:Name="LanguagesLabel" FontSize="15" />
+                    <Label x:Name="CurrenciesLabel" FontSize="15" />
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
